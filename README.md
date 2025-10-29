@@ -78,3 +78,4 @@ You just have to say:<br></br>
 and they do the rest.
 
 That’s kubeadm. 🚀
+.........
